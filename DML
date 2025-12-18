@@ -1,0 +1,17 @@
+1. Write a SQL command to remove a constraint from table.
+   Syntax:
+      ==>Alter table table_name drop primary key;
+   Example:
+      ==>Alter table employee drop unique(emp_id);
+
+2. Write a SQL command to add new column in  a table
+    Syntax:
+       ==>Alter table table_name add column_name datatype;
+    Example:
+       ==>Alter table employee add email varchar(20);
+
+3. Write command to insert more than 1 row at a time.
+    Syntax:
+      ==>insert into table_name values(value1,value2,value3,..),(value1,value2,valu3,..);
+    Example:
+      ==>insert into employee values(123,"Gayathri","gayathri@gmail.com"),(124,"Suba","suba@gmail.com"),(125,"Muthu","muthu@gmail.com");
